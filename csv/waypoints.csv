@@ -1,0 +1,11 @@
+Point,X,Y,Action,Label
+P01,-6.0,-5.5,pen_up,Start
+P02,-4.5,0.0,pen_up,Approach_MP3
+P03,-4.5,0.0,pen_down,MARK_MP3_Machine3
+P04,0.0,0.5,pen_up,Approach_MP1
+P05,0.0,0.5,pen_down,MARK_MP1_Machine1
+P06,1.5,0.5,pen_up,Approach_MP2
+P07,1.5,0.5,pen_down,MARK_MP2_Machine2
+P08,1.5,-4.0,pen_up,Approach_MP4
+P09,1.5,-4.0,pen_down,MARK_MP4_Machine4
+P10,-6.0,-5.5,pen_up,Return_Home
